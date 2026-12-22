@@ -1,0 +1,42 @@
+passed  year 0: output 2.137, labor share 0.657, return 0.1595  2.1365 0.6566 0.1595
+passed  labor share rounds to the printed 66 percent  
+passed  wage bill plus returns to capital equals output  
+passed  output, wage and return are continuous at the region boundary  
+passed  wage in region 2 is 0.5  
+passed  1 - Phi in year 30 of panel a is 0.290  
+passed  full automation in year 20 (b) and 5 (c), not before  
+passed  equation (15) gives 0.18 and the long-run savings rate is 0.56  
+passed  business as usual is case 3 of Proposition 7, growth 0.02  thresholds 0.09 and 0.18
+passed  equation (16) returns R = rho + delta  K+ = 5.072
+note    initial capital with return 0.14: K = 5.072, labor share 0.678 (printed: 4.6 and 66 percent)
+note    initial capital with return 0.16: K = 4.589, labor share 0.656 (printed: 4.6 and 66 percent)
+note    initial capital with return 0.18: K = 4.189, labor share 0.635 (printed: 4.6 and 66 percent)
+passed  (a) capital, output and wage at or above the fixed-capital path  
+passed  (a) capital at or below equation (16)  
+passed  (a) halving the tolerance moves nothing  largest relative change 7.9e-11
+passed  (b) capital, output and wage at or above the fixed-capital path  
+passed  (b) capital at or below equation (16)  
+passed  (b) halving the tolerance moves nothing  largest relative change 4.9e-11
+passed  (c) capital, output and wage at or above the fixed-capital path  
+passed  (c) capital at or below equation (16)  
+passed  (c) halving the tolerance moves nothing  largest relative change 2.8e-11
+passed  (b) end condition at year 20  7.8e-15
+passed  (b) capital after T equals the closed form  1.6e-11
+passed  (b) output growth from year 25 to 30 is 0.18 to two decimals  0.1803
+passed  (b) region 2 no earlier than with capital fixed  18.613 against 10.889
+note    (b) savings rate in year 30: 0.560; long-run value 0.56
+passed  (c) end condition at year 5  8.9e-16
+passed  (c) capital after T equals the closed form  1.9e-11
+passed  (c) output growth from year 10 to 30 is 0.18 to two decimals  0.1804
+passed  (c) region 2 no earlier than with capital fixed  3.579 against 2.722
+note    (c) savings rate in year 30: 0.560; long-run value 0.56
+passed  (a) two-point solver, horizon 200 against 400, years 0 to 30  3.8e-13
+passed  (a) bisection against the two-point solver, years 0 to 30  6.6e-11
+FAILED  (a) output growth, years 200 to 300, against 0.02  0.01948
+AGREES  (a) output growth, years 0 to 30: printed approximately 2 percent  1.62 percent
+AGREES  (b) output growth after the collapse: printed 18 percent  18.03 percent
+MISSES  (c) year of the wage collapse: printed about 3  3.58
+AGREES  (b) wages grow, then collapse before full automation (year 20)  peak in year 13.2, 30 percent above year 0; collapse complete in year 18.61
+AGREES  (a) small decline in the labor share  0.657 to 0.585
+note    growth ratio (b) over (a): 11.2; printed 'ten times faster'; 18 over 2 is 9
+1 failed

@@ -1,0 +1,11 @@
+weight	year_enters_region2	year_returns_to_region1	year_wage_bill_passes_year0_level	output_year30
+0.50	none by year 30	none by year 30	none by year 30	11.44
+0.55	none by year 30	none by year 30	none by year 30	13.75
+0.60	none by year 30	none by year 30	none by year 30	16.88
+0.65	none by year 30	none by year 30	none by year 30	21.30
+0.70	none by year 30	none by year 30	none by year 30	27.81
+0.75	4.91	5.26	8.90	38.00
+0.80	4.59	6.39	9.90	55.22
+0.85	4.30	7.91	11.30	87.53
+0.90	4.03	10.12	13.40	157.44
+0.95	3.80	14.02	17.20	329.25

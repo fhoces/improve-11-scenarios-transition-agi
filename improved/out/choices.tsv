@@ -1,0 +1,12 @@
+choice	options	chosen	why	place in the paper
+savings rule (main)	Euler equation (14); constant rate 0.56	Euler equation (14)	the work plan's default. Section 3.2 sets up the household problem for the dynamics; the constant rate is called a simplifying assumption for Proposition 7. The text on Figure 8 does not say. Switch --savings constant	pp. 18, 22, 23 to 25
+period utility	constant relative risk aversion; other	constant relative risk aversion, eta = 2	Table 2 calls eta the risk aversion parameter	p. 23
+end condition, panels (b) and (c)	exact path after full automation; long finite horizon	C = 0.22 (K + 1.25) at year T	derived from (13) and (15); no approximation	p. 18
+end condition, panel (a)	search on consumption in year 0; two-point solver	bisection on consumption in year 0 (work plan's default): too low when R falls below rho + delta, too high when K falls below K0	both events are ruled out on the optimal path by Proposition 5. A two-point solver with horizons of 200 and 400 years is the cross-check	p. 19
+solver	any	DOP853, relative tolerance 1e-11, stopped and restarted at each region change and at T	not stated in the paper	none
+growth reported for (a)	first 30 years; long run	log growth of output, years 0 to 30	the work plan's match rule; the figure shows years 0 to 30	pp. 24, 25
+collapse year in (c)	first year the wage equals A; other	first year the economy enters region 2 (wage = A = 0.5)	the work plan's match rule	p. 25
+match rule	set before the first run	(a) rounds to 2 percent, (b) rounds to 18 percent, (c) rounds to 3 years	the work plan's default	pp. 24, 25
+weight omega and T of the mixed scenario	read off the figure; found in another version; swept	T = 5; omega swept from 0.50 to 0.95, no value chosen	omega is printed in no version (paper, authors' copy, arXiv source, slides). The task forbids reading coordinates off figures. T = 5 because the text says a short time span and compares it with the aggressive scenario; T = 20 is a switch. Not part of the match	pp. 17, 25
+how the two parts of the mixture start	one shared index; each part on its own path	each part on its own path from 0.392 (work plan's default)	one shared index cannot start both parts at 0.608 with the printed 0.01 (see MODEL.md)	p. 17
+initial capital	4.6 as printed; recomputed steady state	4.6 as printed	the text says capital starts at its steady state; at 4.6 the return is 0.1595, not rho + delta = 0.14. A note, not a change	p. 23
