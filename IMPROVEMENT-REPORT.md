@@ -5,8 +5,8 @@
 | Study | Scenarios for the Transition to AGI |
 | Authors | Anton Korinek and Donghyun Suh, 2024 |
 | Version used | NBER Working Paper 32255, March 2024, https://www.nber.org/papers/w32255. Page numbers below are the numbers printed on the pages (the page of the PDF file is one more) |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 5 of 7: our code runs from start to end and gives another result on one of the three printed values compared (the year of the wage collapse, 3.58 against "about 3"); marks "our code", "parameters as printed", "savings rule and solution method chosen by us", "mixed scenario's weight not printed, not reproduced" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 4 of 6: our code runs from start to end and gives another result on one of the three printed values compared (the year of the wage collapse, 3.58 against "about 3"); marks "our code", "parameters as printed", "savings rule and solution method chosen by us", "mixed scenario's weight not printed, not reproduced" |
 | Date | 22 December 2026 |
 | Done by | Claude Opus 5.6 (searches, code, checks, report); a second Claude Opus 5.6 agent (second check); the plan by Claude Fable 5.2, under the census project's improvement protocol |
 | Cost | 3.58 dollars at API list prices: 1.86 for the searches, the code and its checks and 1.72 for the second check, both of 22 December |
@@ -16,7 +16,7 @@ The paper simulates output and wages under four paths of automation (Figure 8) a
 Python code that solves the model from the printed parameters. It returns two of the three printed values compared and
 misses the third: wages collapse in year 3.58 of the aggressive scenario, where the paper's text says "about 3 years". The
 paper's own figure draws the collapse in year 3.6, so the miss is against the text and not against the figure. A score of
-5 means that the analysis now runs from start to end and does not match every printed value.
+4 means that the analysis now runs from start to end and does not match every printed value.
 
 ## 2. What the authors published
 The paper and slides. Places searched on 22 December 2026:
